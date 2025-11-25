@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tawakkal Watches</title>
+    <meta name="description" content="Tawakkal Watches is an Indian retailer specializing in the sale of vintage and refurbished watches, including popular brands like HMT and Fortis.">
+    <meta name="keywords" content="luxury watches, premium watches, Rolex, Omega, TAG Heuer, authentic watches, Swiss watches, buy watches online India, luxury timepieces, Tawakkal watches">
+    <meta name="author" content="Tawakkal Watches" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Tawakkal Watches - Premium Vintage & Refurbished Watches" />
+    <meta property="og:description" content="India's trusted retailer for vintage and refurbished watches including HMT, Fortis, and luxury brands. Authentic timepieces with warranty." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tawakkalwatches.com" />
+    <meta property="og:image" content="https://tawakkalwatches.com/og-image.jpg" />
+    <meta property="og:site_name" content="Tawakkal Watches" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@tawakkalwatches" />
+    <meta name="twitter:title" content="Tawakkal Watches - Premium Vintage & Refurbished Watches" />
+    <meta name="twitter:description" content="India's trusted retailer for vintage and refurbished watches including HMT, Fortis, and luxury brands. Authentic timepieces with warranty." />
+    <meta name="twitter:image" content="https://tawakkalwatches.com/og-image.jpg" />
+
+    <!-- Additional SEO Meta Tags -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="googlebot" content="noindex, nofollow" />
+    <link rel="canonical" href="https://tawakkalwatches.com" />
+
+    <!-- Preconnect to external domains for faster resource loading -->
+    <link rel="preconnect" href="https://cvzpvgredawxuhreldqm.supabase.co" />
+    <link rel="dns-prefetch" href="https://cvzpvgredawxuhreldqm.supabase.co" />
+    
+    <!-- Add CDN preconnects for images and external resources -->
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+    
+    <!-- Preconnect to Google Fonts for faster font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Preload critical fonts with display swap -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;600&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;600&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;600&display=swap"></noscript>
+    
+    <!-- Preload first hero image for faster LCP - mobile optimized -->
+    <link rel="preload" as="image" href="/src/assets/hero-mobile-1.jpg" fetchpriority="high" type="image/jpeg" media="(max-width: 640px)" />
+    <link rel="preload" as="image" href="/src/assets/hero-watch-optimized-1.jpg" fetchpriority="high" type="image/jpeg" media="(min-width: 641px)" />
+    
+    <!-- Expanded critical CSS for above-the-fold content -->
+    <style>
+      /* Critical CSS Reset */
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      
+      /* System font stack for instant text rendering */
+      body { 
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        background: #0A0E27;
+        color: #F5F5F0;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      
+      #root { min-height: 100vh; }
+      
+      /* Hero section critical styles */
+      .hero-container {
+        position: relative;
+        height: 100vh;
+        width: 100vw;
+        overflow: hidden;
+        background: #0A0E27;
+      }
+      
+      /* Button critical styles */
+      button {
+        font-family: inherit;
+        cursor: pointer;
+      }
+      
+      /* Prevent FOUC and layout shift */
+      .animate-fade-in { 
+        animation: fadeIn 0.6s ease-out;
+        will-change: opacity;
+      }
+      
+      @keyframes fadeIn { 
+        from { opacity: 0; } 
+        to { opacity: 1; } 
+      }
+      
+      /* Loading spinner */
+      .loader {
+        border: 3px solid rgba(213, 178, 94, 0.2);
+        border-top-color: #D5B25E;
+        border-radius: 50%;
+        width: 48px;
+        height: 48px;
+        animation: spin 0.8s linear infinite;
+      }
+      
+      @keyframes spin { 
+        to { transform: rotate(360deg); } 
+      }
+      
+      /* Image optimization */
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    
+    <!-- Defer non-critical JavaScript -->
+    <script>
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(() => {
+          // Non-critical scripts can be loaded here
+        });
+      }
+    </script>
+  </body>
+</html>

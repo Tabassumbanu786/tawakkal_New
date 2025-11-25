@@ -1,0 +1,47 @@
+project_id = "kaadnxxyvpryswbezzib"
+
+[functions.admin-statistics]
+verify_jwt = true
+
+[functions.migrate-external-images]
+verify_jwt = true
+
+[functions.phonepe-initiate-payment]
+verify_jwt = true
+
+[functions.phonepe-verify-payment]
+verify_jwt = true
+
+[functions.phonepe-webhook]
+verify_jwt = false
+
+[functions.import-csv-products]
+verify_jwt = true
+
+[functions.velocity-create-shipment]
+verify_jwt = true
+
+[functions.velocity-track-shipment]
+verify_jwt = true
+
+[functions.velocity-webhook]
+verify_jwt = false
+
+[functions.velocity-check-serviceability]
+verify_jwt = false
+
+[functions.velocity-get-auth-token]
+verify_jwt = false
+
+[functions.phonepe-get-auth-token]
+verify_jwt = false
+
+[functions.fix-product-brands]
+verify_jwt = true
+
+[functions.bulk-update-products]
+verify_jwt = true
+
+[functions.permanent-delete-products]
+verify_jwt = true
+
